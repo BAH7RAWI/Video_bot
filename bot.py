@@ -29,6 +29,15 @@ def main_menu():
 
     return markup
 
+ydl_opts = {
+    "format": "best[height<=720]/best",
+    "outtmpl": "downloads/video.%(ext)s",
+    "merge_output_format": "mp4",
+    "quiet": True,
+    "nocheckcertificate": True,
+    "geo_bypass": True,
+    "retries": 3,
+}
 
 # ========== QUALITY MENU ==========
 def quality_menu():
